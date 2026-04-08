@@ -1,0 +1,12 @@
+path: D:/Downloads/Projects/Machine-Vision-2/dataset_1/PCBData_YOLO
+
+train: images/train
+val: images/val
+
+names:
+  0: open
+  1: short
+  2: mousebite
+  3: spur
+  4: copper
+  5: pinhole
